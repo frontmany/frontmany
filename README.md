@@ -1,13 +1,13 @@
-# ⚡ C++ Developer
+# 🦀 Rust Developer
 
-C++ developer with 1.5 years of commercial experience building real-time video communication software. Focused on networking, multithreading, and encryption. Actively learning Rust and interested in robotics, low-level systems, and performance-critical applications. I enjoy digging into how things work and writing clean, maintainable code.
+Rust developer with a strong C++ background and 1.5 years of commercial experience building real-time video communication software. Focused on systems programming, networking, concurrency, and encryption. Interested in robotics, low-level systems, and performance-critical applications. I enjoy digging into how things work and writing safe, clean, and maintainable code.
 
 ---
 
 # 🛠️ Tech Stack
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white)
 ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl)
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -18,8 +18,8 @@ C++ developer with 1.5 years of commercial experience building real-time video c
 
 ### 🔍 What I'm Currently Exploring
 
-- 🔐 Advanced real-time systems  
-- 🦀 Systems programming with Rust  
+- 🦀 Advanced systems programming & async Rust
+- 🔐 Real-time networking and secure protocols
 - 🧠 Performance optimization and low-latency
 
 ---
